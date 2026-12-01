@@ -4,39 +4,57 @@ A sample Blazor project demonstrating key Syncfusion Kanban features and common 
 
 ## Overview
 
-This repository contains a small sample application that illustrates the primary features of the Syncfusion Blazor Kanban component. Use it as a reference to learn how to bind data, configure swimlanes, validate work-in-progress, and customize card templates.
+This repository contains a small sample application that illustrates the primary features of the Syncfusion [Blazor Kanban](https://www.syncfusion.com/gantt-sdk/blazor-kanban-board) component. Use it as a reference to learn how to bind data, configure swimlanes, validate work-in-progress, and customize card templates.
 
 ## Features
 
-- Data binding (server or client data sources)
-- Swimlane support
-- Toggleable columns
-- WIP (Work-In-Progress) validation
-- Card sorting
-- Custom templates
-- CRUD operations for cards
-
-**Online examples**: https://blazor.syncfusion.com/demos/kanban/overview?theme=bootstrap4
+- **Kanban Board Visualization** - Organizes and displays tasks using an intuitive card-based Kanban interface.
+- **Column-Based Workflow Management** - Groups tasks into customizable workflow stages for better process tracking.
+- **Drag-and-Drop Support** - Allows users to move cards between columns and update task status interactively.
+- **Card Customization** - Displays key task information such as title, description, priority, assignee, and status.
+- **Work Item Tracking** - Helps monitor task progress from creation to completion through different workflow stages.
+- **Swimlane Support** - Demonstrates organizing tasks into logical groups for improved visibility and management.
+- **Dynamic Data Binding** - Binds Kanban cards to a data source and reflects changes in real time.
+- **Responsive Layout** - Provides a consistent Kanban experience across desktop, tablet, and mobile devices.
+- **Syncfusion Kanban Integration** - Showcases the configuration and usage of the Syncfusion Kanban component in a Blazor application.
+- **Agile Project Management Scenario** - Demonstrates how Kanban boards can be used to manage projects, workflows, and team activities efficiently.
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio 2022 17.14+ (or any editor with the .NET CLI)
-- .NET 10 SDK
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Run the project
+## How to run the project
 
-1. Clone the repository to your local machine.
-2. Open the solution in Visual Studio.
-3. Restore NuGet packages by rebuilding the solution or using `dotnet restore`.
-4. Build and run the project from Visual Studio.
+**Visual Studio 2026**:
 
-Optional CLI commands:
+* Checkout this project to a location in your disk.
+* Open the project (`CreatingKanbanSample.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-```powershell
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `CreatingKanbanSample.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
 dotnet restore
-dotnet build
 ```
 
-## Troubleshooting & support
+* Run the application:
 
-If you encounter issues, confirm that packages are restored, the project builds, and the license key is registered correctly. For more details about Syncfusion components consult the Syncfusion Blazor documentation.
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
+
+## References
+
+**Documentation**: https://help.syncfusion.com/gantt-sdk/blazor/kanban/getting-started-with-server-app
+
+**Online examples**: https://blazor.syncfusion.com/demos/kanban/overview?theme=fluent2
