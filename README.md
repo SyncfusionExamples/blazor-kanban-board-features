@@ -20,13 +20,13 @@ This repository contains a small sample application that illustrates the primary
 
 ## Prerequisites
 
-- Visual Studio 2022 (recommended) or later
-- The .NET SDK required by the solution (install the version referenced by the project)
+- Visual Studio 2026 or Visual Studio 2022 17.14+ (or any editor with the .NET CLI)
+- .NET 10 SDK
 
 ## Run the project
 
 1. Clone the repository to your local machine.
-2. Open the solution in Visual Studio 2022.
+2. Open the solution in Visual Studio.
 3. Restore NuGet packages by rebuilding the solution or using `dotnet restore`.
 4. Build and run the project from Visual Studio.
 
